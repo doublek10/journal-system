@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+Allow: /read/*
+Allow: /api/metadata/scholar
+
+Disallow: /api/download
+Disallow: /api/journals/
+
+Sitemap: https://your-domain.com/sitemap.xml
+
+# Allow Google Scholar
+User-agent: Googlebot
+Allow: /
+Allow: /read/*
+Allow: /api/
+
+# Allow other academic search engines
+User-agent: Scholar
+Allow: /
+Allow: /read/*
+Allow: /api/metadata/
